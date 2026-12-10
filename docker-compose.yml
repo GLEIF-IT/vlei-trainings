@@ -4,7 +4,7 @@
 x-vlei-image: &vlei-image
   image: gleif/vlei:1.0.0
 x-witness-demo-image: &witness-demo-image
-  image: gleif/keri:1.2.9
+  image: gleif/keri:1.2.19
 x-keria-image: &keria-image
   image: gleif/keria:0.3.0
 x-sally-image: &sally-image

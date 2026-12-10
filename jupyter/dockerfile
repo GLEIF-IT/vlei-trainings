@@ -30,7 +30,6 @@ ENV PATH="/root/.deno/bin:${PATH}"
 # Using --no-cache-dir helps keep the image smaller
 RUN pip install --no-cache-dir \
     jupyterlab==4.* \
-    gleif_hio==0.6.22 \
     rich[jupyter] \
     nbmake \
     pytest && \
