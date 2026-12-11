@@ -94,7 +94,7 @@ This can be useful for decluttering the view or before re-running a notebook fro
 
 This material was created and tested to work with:
 
-- **[weboftrust/keri:1.2.6](https://github.com/WebOfTrust/keripy/releases/tag/1.2.6)**
+- **[gleif/keri:1.2.19](https://pypi.org/project/gleif-keri/1.2.19/)**
 - **[gleif/keria:0.3.0](https://github.com/GLEIF-IT/keria/releases/tag/0.3.0)**
 - **[weboftrust/signify-ts:0.3.0-rc1](https://www.npmjs.com/package/signify-ts)**
 - **[weboftrust/vlei:1.0.0](https://github.com/WebOfTrust/vLEI/releases/tag/1.0.0)**
@@ -14195,7 +14195,7 @@ This can be useful for decluttering the view or before re-running a notebook fro
 
 This material was created and tested to work with:
 
-- **[weboftrust/keri:1.2.6](https://github.com/WebOfTrust/keripy/releases/tag/1.2.6)**
+- **[gleif/keri:1.2.19](https://pypi.org/project/gleif-keri/1.2.19/)**
 - **[gleif/keria:0.3.0](https://github.com/GLEIF-IT/keria/releases/tag/0.3.0)**
 - **[weboftrust/signify-ts:0.3.0-rc1](https://www.npmjs.com/package/signify-ts)**
 - **[weboftrust/vlei:1.0.0](https://github.com/WebOfTrust/vLEI/releases/tag/1.0.0)**
